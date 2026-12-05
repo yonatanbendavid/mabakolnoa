@@ -1,0 +1,1 @@
+2026-12-05T17:27:36 ticket system: cintlv.presglobal.store: Exception calling "DownloadData" with "1" argument(s): "The remote server returned an error: (403) Forbidden." / cintlv.pres.global: Exception calling "DownloadData" with "1" argument(s): "The remote server returned an error: (403) Forbidden." | cinema.co.il calendar: OK
