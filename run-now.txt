@@ -1,0 +1,2 @@
+Changing this file on main starts one update of the schedules.
+Last request: 2027-01-02 03:23 Israel time
